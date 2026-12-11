@@ -4,15 +4,38 @@
 
 A personal portfolio page built from the DevFolio Bootstrap template.
 
-It has a header with the name and role, an about section with skills, a services list, a portfolio grid, a blog teaser and a contact form layout.
+**Stack:** HTML5, CSS3, Bootstrap 5.0.2, Font Awesome Free 5.15.3, and one utility stylesheet loaded from w3schools.com. The only scripts are Bootstrap and Popper.
 
-**Stack:** HTML5, CSS3, Bootstrap 4, Font Awesome. The only scripts are Bootstrap and Popper; the navigation is anchors on one page.
+**What is on the page:**
+- `index.html` in the root is only a redirect into `HTML/index.html`, where the page lives.
+- Header with the name, the role and the menu.
+- `#about` bio, photo and skill bars.
+- `#SERVICES` six services with icons.
+- `#COUNTER` counters for projects, clients and awards.
+- `#PROTOFILO` six portfolio cards with hover overlays.
+- Testimonial carousel with two quotes.
+- `#BLOG` three blog teasers.
+- `#CONTACT` contact form layout, visual only, it sends nothing, then the footer.
 
-**Run it locally:**
+**Files:**
 
-```bash
-cd DevFolio
-python3 -m http.server 8000
+```
+index.html                 redirect into HTML/
+HTML/index.html            the page itself
+CSS/bootstrap.css          Bootstrap 5
+CSS/all.min.css            Font Awesome 5
+CSS/font-awesome.min.css   Font Awesome 4.7, for the older icons
+CSS/style.css              the site's own styles
+JavaScript/bootstrap.min.js, JavaScript/popper.min.js   Bootstrap
+images/                    photos and the favicon
+webfonts/                  the icon font files
 ```
 
-Then open http://localhost:8000. The root `index.html` redirects into `HTML/index.html`, where the page itself lives.
+**Run it locally:**
+1. `git clone https://github.com/Noura-Saad19/DevFolio.git`
+2. `cd DevFolio`
+3. Start a static server: `python3 -m http.server 8000` (on Windows use `py -m http.server 8000`).
+4. Open http://localhost:8000, which redirects to `/HTML/index.html`.
+5. Stop the server with Ctrl+C when you are done.
+
+Double-clicking the root `index.html` opens the site too, because the redirect is a relative one. `HTML/index.html` also links `https://www.w3schools.com/w3css/4/w3.css`, so that one stylesheet needs an internet connection; offline the page still renders, without the utilities it provides.
