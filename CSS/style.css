@@ -29,8 +29,11 @@ header{
     font-weight: 600;   
 }
 .Home h2::after{
-    content: "";
-    animation: changeWord 3s infinite;
+    content: "|";
+    animation: blink 1s step-end infinite;
+}
+@keyframes blink{
+    50%{ opacity: 0; }
 }
 .navbar-nav .nav-item .nav-link {
     color: white !important;
@@ -46,6 +49,59 @@ header{
     color: #09c !important;
 }
 /* End of Header Style */
+
+/* Navbar: it stays on screen while scrolling, so it needs an opaque surface and a
+   soft shadow instead of a transparent strip over the page content. */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1030;
+    min-height: 64px;
+    padding: 0.5rem 1rem;
+    background-color: #121212 !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.28);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Collapsed menu on phones and tablets: the open menu used to sit in the flow and let
+   the page show through it. Make it a panel layered above the content. */
+@media (max-width: 991.98px) {
+    .navbar .navbar-collapse {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #0c0c0c;
+        padding: 0.5rem 1rem 1rem;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+        max-height: calc(100vh - 64px);
+        overflow-y: auto;
+    }
+
+    .navbar .navbar-nav {
+        padding: 0 !important;
+    }
+
+    .navbar-nav .nav-item .nav-link {
+        padding: 0.6rem 0;
+    }
+}
+
+@media (min-width: 992px) {
+    .navbar {
+        padding-top: 0.25rem;
+        padding-bottom: 0.25rem;
+    }
+}
+
+/* Blog cards: on a phone the columns stack with no gap, so the cards touched. */
+@media (max-width: 767.98px) {
+    .Blog .row.pt-5 > [class*="col-"] + [class*="col-"] {
+        margin-top: 1.5rem;
+    }
+}
 
 /* About Style */
 .about , .Services ,.Portofilo ,.Blog{
@@ -348,35 +404,6 @@ footer{
     clear: both;
 }
 
-@keyframes changeWord {
-    0%{content: "D|";}
-    5%{content: "De|";}
-    10%{content: "Dev|";}
-    15%{content: "Deve|";}
-    20%{content: "Devel|";}
-    25%{content: "Develo|";}
-    30%{content: "Develop|";}
-    35%{content: "Develope|";}
-    40%{content: "Developer|";}
-    45%{content: "D|";}
-    50%{content: "De|";}
-    55%{content: "Des|";}
-    60%{content: "Desi|";}
-    65%{content: "Desig|";}
-    70%{content: "Design|";}
-    75%{content: "Designe|";}
-    80%{content: "Designer|";}
-    82%{content: "F|";}
-    84%{content: "Fr|";}
-    86%{content: "Fre|";}
-    88%{content: "Free|";}
-    90%{content: "Freel|";}
-    92%{content: "Freela|";}
-    94%{content: "Freelan|";}
-    96%{content: "Freelanc|";}
-    98%{content: "Freelance|";}
-    100%{content: "Freelancer|";}
-}
 /* Small screens: the section padding, the container, the m-5 on the white card and the
    column padding stacked up and left the contact column 68px wide on a 360px screen. */
 @media (max-width: 767.98px) {
