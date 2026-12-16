@@ -51,3 +51,5 @@ Double-clicking the root `index.html` opens the site too, because the redirect i
 **Blog cards:** on a phone the stacked cards touched each other; they now have a 24px gap between them.
 
 The `DROP DOWN` menu in the nav was a template placeholder: eight items, all pointing at `#`, with no section behind any of them. It is gone, so the menu is the six sections that exist. The footer credit also linked to `#`; the text stays, the link does not.
+
+The three blog cards also linked their image, title and author to `#`. The links are gone and the cards stay; the title and the author name keep their 20px size and the title keeps its line box, so the cards look the same as before.
