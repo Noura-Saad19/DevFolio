@@ -276,13 +276,17 @@ header{
     color: black;
 }
 
-.card-content a{
-    text-decoration: none;
+/* The card title and the author used to be links, and their size and colour lived on
+   the anchor. They stay on the text now, with the same 33.6px line box the title had
+   while it sat inside a 20px anchor in a 28px heading. */
+.card-content h3{
     color: #1e1e1e;
     font-size: 20px;
-    margin-top: 15px;
-    margin-bottom: 12px;
-
+    line-height: 1.68;
+}
+.card-footer .author{
+    color: #1e1e1e;
+    font-size: 20px;
 }
 .card-blog{
     border-radius: 4px;
@@ -429,19 +433,4 @@ footer{
         min-height: 24px;
         line-height: 1.6;
     }
-}
-
-/* Tap targets: the image links were only 17px tall and the icon and "read more" links
-   were smaller than a fingertip. */
-.card-img a {
-    display: block;
-}
-
-.proto-icon a,
-.card-footer a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 44px;
-    min-height: 44px;
 }
