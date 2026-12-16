@@ -25,7 +25,7 @@ header{
     align-items: center;  
 }
 .Home h1{
-    font-size: 4.5rem;
+    font-size: clamp(2rem, 9vw, 4.5rem);
     font-weight: 600;   
 }
 .Home h2::after{
@@ -376,4 +376,51 @@ footer{
     96%{content: "Freelanc|";}
     98%{content: "Freelance|";}
     100%{content: "Freelancer|";}
+}
+/* Small screens: the section padding, the container, the m-5 on the white card and the
+   column padding stacked up and left the contact column 68px wide on a 360px screen. */
+@media (max-width: 767.98px) {
+    .Contact.p-5 {
+        padding: 1.5rem 0.75rem !important;
+    }
+
+    .contact-content.bg-white.m-5 {
+        margin: 0 !important;
+        padding: 1.25rem !important;
+    }
+
+    .contact-content .title h5 {
+        font-size: 1.5rem;
+    }
+
+    .list li {
+        overflow-wrap: anywhere;
+    }
+
+    .social-icons i {
+        font-size: 1rem;
+        padding: 8px;
+    }
+
+    .link-footer .tag,
+    .footer-content a {
+        display: inline-block;
+        min-height: 24px;
+        line-height: 1.6;
+    }
+}
+
+/* Tap targets: the image links were only 17px tall and the icon and "read more" links
+   were smaller than a fingertip. */
+.card-img a {
+    display: block;
+}
+
+.proto-icon a,
+.card-footer a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
 }
