@@ -49,3 +49,5 @@ Double-clicking the root `index.html` opens the site too, because the redirect i
 **Portfolio cards:** the six work cards wrapped their images in `<a href="">` and their round icon in `<a href="#">`, so every click reloaded the page and jumped to the top. With no project pages to point at, the links are gone and the cards stay as they are: same images, same titles, same layout.
 
 **Blog cards:** on a phone the stacked cards touched each other; they now have a 24px gap between them.
+
+The `DROP DOWN` menu in the nav was a template placeholder: eight items, all pointing at `#`, with no section behind any of them. It is gone, so the menu is the six sections that exist. The footer credit also linked to `#`; the text stays, the link does not.
