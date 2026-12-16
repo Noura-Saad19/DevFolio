@@ -42,12 +42,6 @@ header{
 .navbar-nav .nav-item .nav-link:hover{
     text-decoration: underline;
 }
-.dropdown-menu li a{
-    color: black !important;
-}
-.dropdown-menu li a:hover{
-    color: #09c !important;
-}
 /* End of Header Style */
 
 /* Navbar: it stays on screen while scrolling, so it needs an opaque surface and a
