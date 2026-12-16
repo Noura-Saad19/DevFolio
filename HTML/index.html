@@ -303,7 +303,7 @@
                 <div class="col-md-4">
                     <div class="proto-card">
                         <div class="card-img" style="overflow: hidden;">
-                            <a href=""><img src="../images/work-1.jpg" class="w-100" alt="work image"></a>
+                            <img src="../images/work-1.jpg" class="w-100" alt="work image">
                         </div>
                         <div class="proto-content p-3">
                             <div class="row">
@@ -313,7 +313,7 @@
                                 </div>
                                 <div class="col-sm-4">
                                     <div class="proto-icon">
-                                        <a href="#"><i class="fas fa-plus-circle"></i></a>
+                                        <i class="fas fa-plus-circle"></i>
                                     </div>
                                 </div>
                             </div>
@@ -323,7 +323,7 @@
                 <div class="col-md-4">
                     <div class="proto-card">
                         <div class="card-img" style="overflow: hidden;">
-                            <a href=""><img src="../images/work-2.jpg" class="w-100" alt="work image"></a>
+                            <img src="../images/work-2.jpg" class="w-100" alt="work image">
                         </div>
                         <div class="proto-content p-3">
                             <div class="row">
@@ -333,7 +333,7 @@
                                 </div>
                                 <div class="col-sm-4">
                                     <div class="proto-icon">
-                                        <a href="#"><i class="fas fa-plus-circle"></i></a>
+                                        <i class="fas fa-plus-circle"></i>
                                     </div>
                                 </div>
                             </div>
@@ -343,7 +343,7 @@
                 <div class="col-md-4">
                     <div class="proto-card">
                         <div class="card-img" style="overflow: hidden;">
-                            <a href=""><img src="../images/work-3.jpg" class="w-100" alt="work image"></a>
+                            <img src="../images/work-3.jpg" class="w-100" alt="work image">
                         </div>
                         <div class="proto-content p-3">
                             <div class="row">
@@ -353,7 +353,7 @@
                                 </div>
                                 <div class="col-sm-4">
                                     <div class="proto-icon">
-                                        <a href="#"><i class="fas fa-plus-circle"></i></a>
+                                        <i class="fas fa-plus-circle"></i>
                                     </div>
                                 </div>
                             </div>
@@ -363,7 +363,7 @@
                 <div class="col-md-4">
                     <div class="proto-card">
                         <div class="card-img" style="overflow: hidden;">
-                            <a href=""><img src="../images/work-4.jpg" class="w-100" alt="work image"></a>
+                            <img src="../images/work-4.jpg" class="w-100" alt="work image">
                         </div>
                         <div class="proto-content p-3">
                             <div class="row">
@@ -373,7 +373,7 @@
                                 </div>
                                 <div class="col-sm-4">
                                     <div class="proto-icon">
-                                        <a href="#"><i class="fas fa-plus-circle"></i></a>
+                                        <i class="fas fa-plus-circle"></i>
                                     </div>
                                 </div>
                             </div>
@@ -383,7 +383,7 @@
                 <div class="col-md-4">
                     <div class="proto-card">
                         <div class="card-img" style="overflow: hidden;">
-                            <a href=""><img src="../images/work-5.jpg" class="w-100" alt="work image"></a>
+                            <img src="../images/work-5.jpg" class="w-100" alt="work image">
                         </div>
                         <div class="proto-content p-3">
                             <div class="row">
@@ -393,7 +393,7 @@
                                 </div>
                                 <div class="col-sm-4">
                                     <div class="proto-icon">
-                                        <a href="#"><i class="fas fa-plus-circle"></i></a>
+                                        <i class="fas fa-plus-circle"></i>
                                     </div>
                                 </div>
                             </div>
@@ -403,7 +403,7 @@
                 <div class="col-md-4">
                     <div class="proto-card">
                         <div class="card-img" style="overflow: hidden;">
-                            <a href=""><img src="../images/work-6.jpg" class="w-100" alt="work image"></a>
+                            <img src="../images/work-6.jpg" class="w-100" alt="work image">
                         </div>
                         <div class="proto-content p-3">
                             <div class="row">
@@ -413,7 +413,7 @@
                                 </div>
                                 <div class="col-sm-4">
                                     <div class="proto-icon">
-                                        <a href="#"><i class="fas fa-plus-circle"></i></a>
+                                        <i class="fas fa-plus-circle"></i>
                                     </div>
                                 </div>
                             </div>
@@ -677,6 +677,39 @@
     <!-- end of footer section -->
 
     <div class="clear-fix"></div>
+    <script>
+        /* Typewriter for the headline under the name. 100ms per letter and a pause at
+           the end of each word, so it can actually be read. */
+        (function () {
+            var target = document.querySelector(".Home h2");
+            if (!target) return;
+            var words = ["Developer", "Designer", "Freelancer"];
+            var TYPE_MS = 100;
+            var HOLD_MS = 1500;
+            if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+                target.textContent = words[0];
+                return;
+            }
+            var word = 0;
+            var letter = 0;
+            function step() {
+                var current = words[word];
+                target.textContent = current.slice(0, letter);
+                if (letter < current.length) {
+                    letter++;
+                    setTimeout(step, TYPE_MS);
+                } else {
+                    setTimeout(function () {
+                        word = (word + 1) % words.length;
+                        letter = 0;
+                        step();
+                    }, HOLD_MS);
+                }
+            }
+            step();
+        })();
+    </script>
+
 </body>
 
 </html>
