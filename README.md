@@ -41,3 +41,11 @@ webfonts/                  the icon font files
 Double-clicking the root `index.html` opens the site too, because the redirect is a relative one. `HTML/index.html` also links `https://www.w3schools.com/w3css/4/w3.css`, so that one stylesheet needs an internet connection; offline the page still renders, without the utilities it provides.
 
 **Responsive layout:** the page was laid out for a desktop only. It now fits from a 360px phone up to a wide desktop: the hero headline scales with the screen instead of a fixed 4.5rem, the contact card no longer collapses to a 68px column on a phone (the section padding, the container, the `m-5` card and the column padding were stacking up), the address line wraps instead of pushing the page 29px wider than the screen, and the image links, the round icon links and the "read more" links are at least 44px so they can be tapped. Nothing in the copy, the images or the Bootstrap version changed.
+
+**Nav bar:** the bar is fixed, so it now has its own surface instead of floating transparent over the page: a dark bar with a soft shadow and a little less padding on wide screens. Below 992px the open menu is its own panel under the bar with a solid dark background, so the links no longer sit on top of the hero photo.
+
+**Hero typewriter:** the headline under the name used a 3 second CSS animation with 60 keyframe steps, which read as a blur. It is now a small inline script that types 100ms per letter and holds each word for 1.5 seconds before the next one, and it respects `prefers-reduced-motion` by showing the first word straight away.
+
+**Portfolio cards:** the six work cards wrapped their images in `<a href="">` and their round icon in `<a href="#">`, so every click reloaded the page and jumped to the top. With no project pages to point at, the links are gone and the cards stay as they are: same images, same titles, same layout.
+
+**Blog cards:** on a phone the stacked cards touched each other; they now have a 24px gap between them.
