@@ -39,3 +39,5 @@ webfonts/                  the icon font files
 5. Stop the server with Ctrl+C when you are done.
 
 Double-clicking the root `index.html` opens the site too, because the redirect is a relative one. `HTML/index.html` also links `https://www.w3schools.com/w3css/4/w3.css`, so that one stylesheet needs an internet connection; offline the page still renders, without the utilities it provides.
+
+**Responsive layout:** the page was laid out for a desktop only. It now fits from a 360px phone up to a wide desktop: the hero headline scales with the screen instead of a fixed 4.5rem, the contact card no longer collapses to a 68px column on a phone (the section padding, the container, the `m-5` card and the column padding were stacking up), the address line wraps instead of pushing the page 29px wider than the screen, and the image links, the round icon links and the "read more" links are at least 44px so they can be tapped. Nothing in the copy, the images or the Bootstrap version changed.
